@@ -1,7 +1,7 @@
-# Machine Failure Prediction - Predictive Maintenance
+# Predictive Maintenance for Industrial Equipment using Machine Learning
 
 ## 📋 Project Overview
-This project implements a machine learning solution for predictive maintenance by classifying machine failures using the AI4I 2020 Predictive Maintenance Dataset. The system employs multiple classification algorithms to predict equipment failures before they occur, enabling proactive maintenance and reducing downtime.
+This project implements a machine learning solution for predictive maintenance by classifying machine failures using the **AI4I 2020 Predictive** Maintenance Dataset. The system employs multiple classification algorithms to predict equipment failures before they occur, enabling proactive maintenance and reducing downtime.
 
 ## 🎯 Business Problem
 Unplanned machine failures in industrial settings lead to:
